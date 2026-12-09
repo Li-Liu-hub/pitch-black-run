@@ -1,0 +1,25 @@
+DawnLike - 16x16 Universal Rogue-like tileset v1.81
+Source: https://opengameart.org/content/dawnlike-16x16-universal-rogue-like-tileset-v181
+
+Creators:
+- Tileset & sprites by DragonDePlatino
+- Color palette: DawnBringer 16-color palette by DawnBringer
+
+License:
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+Summary: https://creativecommons.org/licenses/by/4.0/
+Legal Code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Warranty Disclaimer (CC BY 4.0 Section 5):
+Unless otherwise separately undertaken by the Licensor, to the extent possible,
+the Licensor offers the Licensed Material as-is and as-available, and makes no
+representations or warranties of any kind concerning the Licensed Material,
+whether express, implied, statutory, or other.
+
+Adapted files and modifications in Pitch Black Run:
+1. src/client/assets/actors.png (rows 4-6):
+   Two-frame wolf, lion, and tiger hunter sprites extracted from DawnLike,
+   mirrored, and packed into the project actor sprite sheet.
+2. src/client/assets/gatehouse.png:
+   Selected props and a hidden Platino extracted from DawnLike and composited
+   into the dungeon gatehouse cover artwork alongside CC0 tileset architecture.

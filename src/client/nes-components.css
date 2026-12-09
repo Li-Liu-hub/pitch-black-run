@@ -1,0 +1,167 @@
+/*!
+ * NES.css v2.3.0 component excerpts
+ * Copyright (c) 2018 B.C.Rikko <https://github.com/BcRikko>
+ * Licensed under the MIT License. See docs/licenses/NES.css.txt.
+ */
+.nes-btn {
+  border-image-slice: 2;
+  border-image-width: 2;
+  border-image-repeat: stretch;
+  border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version="1.1" width="5" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2 1 h1 v1 h-1 z M1 2 h1 v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>');
+  border-image-outset: 2;
+  position: relative;
+  display: inline-block;
+  padding: 6px 8px;
+  margin: 4px;
+  text-align: center;
+  vertical-align: middle;
+  cursor: pointer;
+  color: #212529;
+  background-color: #fff;
+}
+
+@media all and (-webkit-min-device-pixel-ratio: 0) and (min-resolution: 0.001dpcm) {
+  .nes-btn {
+    border-image-repeat: space;
+  }
+}
+
+@supports (-moz-appearance: meterbar) {
+  .nes-btn {
+    border-image-repeat: stretch;
+  }
+}
+
+.nes-btn::after {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  bottom: -4px;
+  left: -4px;
+  content: "";
+  box-shadow: inset -4px -4px #adafbc;
+}
+
+.nes-btn:hover {
+  color: #212529;
+  text-decoration: none;
+  background-color: #e7e7e7;
+}
+
+.nes-btn:hover::after {
+  box-shadow: inset -6px -6px #adafbc;
+}
+
+.nes-btn:focus {
+  box-shadow: 0 0 0 6px rgba(173, 175, 188, 0.3);
+}
+
+.nes-btn:active:not(.is-disabled)::after {
+  box-shadow: inset 4px 4px #adafbc;
+}
+
+.nes-btn:focus {
+  outline: 0;
+}
+
+.nes-btn.is-disabled, .nes-btn.is-disabled:hover, .nes-btn.is-disabled:focus {
+  color: #212529;
+  cursor: not-allowed;
+  background-color: #d3d3d3;
+  box-shadow: inset -4px -4px #adafbc;
+  opacity: 0.6;
+}
+
+.nes-btn.is-success {
+  color: #fff;
+  background-color: #92cc41;
+}
+
+.nes-btn.is-success::after {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  bottom: -4px;
+  left: -4px;
+  content: "";
+  box-shadow: inset -4px -4px #4aa52e;
+}
+
+.nes-btn.is-success:hover {
+  color: #fff;
+  text-decoration: none;
+  background-color: #76c442;
+}
+
+.nes-btn.is-success:hover::after {
+  box-shadow: inset -6px -6px #4aa52e;
+}
+
+.nes-btn.is-success:focus {
+  box-shadow: 0 0 0 6px rgba(74, 165, 46, 0.3);
+}
+
+.nes-btn.is-success:active:not(.is-disabled)::after {
+  box-shadow: inset 4px 4px #4aa52e;
+}
+
+.nes-container {
+  position: relative;
+  padding: 1.5rem 2rem;
+  border-color: black;
+  border-style: solid;
+  border-width: 4px;
+}
+
+.nes-container > :last-child {
+  margin-bottom: 0;
+}
+
+.nes-container.is-centered {
+  text-align: center;
+}
+
+.nes-container.is-right {
+  text-align: right;
+}
+
+.nes-container.with-title > .title {
+  display: table;
+  padding: 0 0.5rem;
+  margin: -1.8rem 0 1rem;
+  font-size: 1rem;
+  background-color: #fff;
+}
+
+.nes-container.with-title.is-centered > .title {
+  margin: -2rem auto 1rem;
+}
+
+.nes-container.with-title.is-right > .title {
+  margin: -2rem 0 1rem auto;
+}
+
+.nes-container.is-dark {
+  position: relative;
+  margin: 4px;
+  color: #fff;
+  background-color: #212529;
+  border-color: white;
+}
+
+.nes-container.is-dark::after {
+  position: absolute;
+  top: -7.2px;
+  right: -7.2px;
+  bottom: -7.2px;
+  left: -7.2px;
+  z-index: -1;
+  content: "";
+  background-color: #212529;
+}
+
+.nes-container.is-dark.with-title > .title {
+  color: #fff;
+  background-color: #212529;
+}
+
